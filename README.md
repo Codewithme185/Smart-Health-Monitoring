@@ -1,24 +1,22 @@
-# Smart Health Monitoring for Old People 🧠❤️
+# Smart Health Monitoring
 
-This project monitors elderly health using Python and Machine Learning.
-It predicts health risk and sends alerts in emergency cases.
+An educational Python and machine learning prototype exploring elderly health monitoring and risk alerts.
 
-## Features
-- Heart Rate monitoring
-- Temperature monitoring
-- ML based risk prediction
-- Emergency alert system
+## Project scope
+
+- Heart rate and temperature monitoring concepts
+- Machine learning risk prediction
+- Emergency alert concept
 - Health dashboard
 
-## Technologies Used
-- Python
-- Scikit-learn
-- Pandas
-- Streamlit
-- Matplotlib
+## Technologies
 
-## Use Case
-Helps elderly people by early detection of health risks and notifying family members.
+Python, scikit-learn, pandas, Streamlit and Matplotlib.
+
+## Limitations
+
+This is not a validated medical device or clinical decision system. Its predictions and alerts must not be relied upon for medical diagnosis, emergency detection or treatment. Real-world use would require independent clinical validation, reliable sensor integration and privacy safeguards.
 
 ## Author
-Md Iklakhul
+
+[Md Iklakhul](https://github.com/Codewithme185)
